@@ -1,4 +1,4 @@
-*N.B. we call "admins" players that should be able to use admin features of Nations plugin, it can also be moderators depending on how your server staff hierarchy*
+*N.B. we call "admins" players that should be able to use admin features of Nations plugin, it can also be moderators depending on your server staff hierarchy*
 
 ### In-game admin commands
 
