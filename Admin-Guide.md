@@ -1,6 +1,8 @@
+*N.B. we call "admins" players that should be able to use admin features of Nations plugin, it can also be moderators depending on how your server staff hierarchy*
+
 ### In-game admin commands
 
-While users should only have access to `/nation` and `/zone` commands, admins (and eventually moderators) should also use `/nationadmin` (or `/na`) and `/nationworld` (or `/nw`) to have access to more advanced commands.
+While users should only have access to `/nation` and `/zone` commands, admins should also use `/nationadmin` (or `/na`) and `/nationworld` (or `/nw`) to have access to more advanced commands.
 
 
 
