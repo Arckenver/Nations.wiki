@@ -1,2 +1,5 @@
-[]()
-[]()
+[Home]()
+[User Guide]()
+[Admin Guide]()
+[Commands]()
+[Permissions]()
