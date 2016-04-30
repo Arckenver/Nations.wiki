@@ -1,4 +1,4 @@
-#### [Home]()
+#### [Home](https://github.com/Arckenver/Nations/wiki)
 #### [User Guide]()
 #### [Admin Guide]()
 #### [Commands]()
