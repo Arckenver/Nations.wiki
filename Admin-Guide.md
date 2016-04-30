@@ -4,7 +4,27 @@
 
 While users should only have access to `/nation` and `/zone` commands, admins should also use `/nationadmin` (or `/na`) and `/nationworld` (or `/nw`) to have access to more advanced commands.
 
+#### /nationadmin
 
+This command enables you to manage nations without being part of its staff. Its different sub-commands make you able to
+
+* Change nation's president
+* Change nation's name
+* Force player to join/leave nation
+* Give, take or set money to/from/of nation bank
+* Delete nation
+
+*See the [full list of commands]() to have a detailed list of `/na` commands*
+
+With this command you can also create admin nations.
+
+#### admin nations
+
+Admin nations are nations without president, citizens, money, zones, or claimable block limit. They should be created and managed by admins using the `/na` commands. They can be used to protect special areas like your spawn.
+
+#### /nationworld
+
+*See the [full list of commands]() to have a detailed list of `/nw` commands*
 
 ### Configuration
 
