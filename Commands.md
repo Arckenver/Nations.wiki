@@ -23,8 +23,12 @@
         * **`add <player>`** - 
         * **`remove <player>`** - 
     * **`perm`** - 
-        * **`outsider`** - 
-        * **`citizen`** - 
+        * **`outsider`**
+            * **`build <true|false>`** - 
+            * **`interact <true|false>`** - 
+        * **`citizen`**
+            * **`build <true|false>`** - 
+            * **`interact <true|false>`** - 
     * **`flag`** - 
         * **`pvp <true|false>`** - 
         * **`fire <true|false>`** - 
