@@ -2,8 +2,9 @@
 
 Grab the [latest release of Nations](https://github.com/Arckenver/Nations/releases) and put the jar file you got in the `mod` folder of your server.
 
-*N.B. below we call "admins" players that should be able to use admin features of Nations plugin, it can also be moderators depending on your server staff hierarchy*
 ### In-game admin commands
+
+*N.B. below we call "admins" players that should be able to use admin features of Nations plugin, it can also be moderators depending on your server staff hierarchy*
 
 While users should only have access to `/nation` and `/zone` commands, admins should also use `/nationadmin` (or `/na`) and `/nationworld` (or `/nw`) to have access to more advanced commands.
 
