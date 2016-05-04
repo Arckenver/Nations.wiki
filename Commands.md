@@ -39,6 +39,8 @@
 
 ### /zone
 
+*N.B. When not specified, the zone Nations consider is the one your standing on, if any. Owner commands (perms, flags, coowners etc) can also be executed by nation staff members.*
+
 * **`/z 
     * **`info [zone]`** - Gives you information about the given zone, or the zone you're standing on if none specified.
     * **`list`** - Gives you the list of all zones in your nation.
