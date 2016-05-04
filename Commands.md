@@ -1,7 +1,7 @@
 ### /nation
 
 * **`/n`**
-    * **`info [nation]`** - Gives you information about the given nation, or the nation you're in if none specified.
+    * **`info [nation]`** - Gives you information about the given nation, or your nation if none specified.
     * **`here`** - Gives you information about the nation you're standing on, if any.
     * **`list`** - Gives you the list of all nations.
     * **`create <name>`** - Create a nation with the given name. Name must be alphanumeric and between 1 and 16 characters (editable in config).
@@ -37,6 +37,71 @@
 
 ### /zone
 
+* **`/z 
+    * **`info [zone]`** - Gives you information about the given zone, or the zone you're standing on if none specified.
+    * **`list`** - Gives you the list of all zones in your nation.
+    * **`create <name>`** - Create a zone in your nation with the given name defined by the area you've selected with golden axe.
+    * **`coowner`**
+        * **`add <player>`** - 
+        * **`remove <player>`** - 
+    * **`setowner <player>`** - 
+    * **`delowner`** - 
+    * **`sell <amount>`** - 
+    * **`buy`** - 
+    * **`perm`**
+        * **`outsider`**
+            * **`build <true|false>`** - Allow/Disallow people who are not in your nation to place or break blocks in your zone.
+            * **`interact <true|false>`** - Allow/Disallow people who are not in your nation to open chests, switch doors, push buttons etc in your zone.
+        * **`citizen`**
+            * **`build <true|false>`** - Allow/Disallow regular citizens of the your nation to place or break blocks in your zone.
+            * **`interact <true|false>`** - Allow/Disallow regular citizens of the your nation to open chests, switch doors, push buttons etc in your zone.
+        * **`coowner`**
+            * **`build <true|false>`** - Allow/Disallow your coowners to place or break blocks in your zone.
+            * **`interact <true|false>`** - Allow/Disallow your coowners to open chests, switch doors, push buttons etc in your zone.
+    * **`flag`**
+        * **`pvp <true|false>`** - Enable/Disable pvp in .
+        * **`fire <true|false>`** - Enable/Disable fire spreading in .
+        * **`mobs <true|false>`** - Enable/Disable mob spawning in .
+        * **`explosions <true|false>`** - Enable/Disable exposions in .
+
 ### /nationadmin
 
+* **`/na
+    * **`create <name>`** - 
+    * **`delete <nation>`** - 
+    * **`setname <nation> <name>`** - 
+    * **`setpres <nation> <player>`** - 
+    * **`forcejoin <nation> <player>`** - 
+    * **`forceleave <player>`** - 
+    * **`eco <give|take|set> <nation> <amount>
+        * **`give <nation> <amount>`** - Give to the given nation's bank the given amount of money
+        * **`take <nation> <amount>`** - Take from the given nation's bank the given amount of money
+        * **`set <nation> <amount>`** - Set the given nation's money to the given amount
+    * **`perm <nation>`**
+        * **`outsider`**
+            * **`build <true|false>`** - Allow/Disallow 
+            * **`interact <true|false>`** - Allow/Disallow 
+        * **`citizen`**
+            * **`build <true|false>`** - Allow/Disallow 
+            * **`interact <true|false>`** - Allow/Disallow 
+    * **`flag <nation>`**
+        * **`pvp <true|false>`** - Enable/Disable pvp in the given nation.
+        * **`fire <true|false>`** - Enable/Disable fire spreading in the given nation.
+        * **`mobs <true|false>`** - Enable/Disable mob spawning in the given nation.
+        * **`explosions <true|false>`** - Enable/Disable exposions in the given nation.
+
 ### /nationworld
+
+* **`/nw
+    * **`info [world]`** - 
+    * **`list`** - 
+    * **`enable <world>`** - 
+    * **`disable <world>`** - 
+    * **`perm`**
+        * **`build <true|false>`** - Allow/Disallow players place or break blocks in the wilderness.
+        * **`interact <true|false>`** - Allow/Disallow players open chests, switch doors, push buttons etc in the wilderness.
+    * **`flag`**
+        * **`pvp <true|false>`** - Enable/Disable pvp in the world you're in.
+        * **`fire <true|false>`** - Enable/Disable fire spreading in the world you're in.
+        * **`mobs <true|false>`** - Enable/Disable mob spawning in the world you're in.
+        * **`explosions <true|false>`** - Enable/Disable exposions in the world you're in.
