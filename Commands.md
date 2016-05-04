@@ -1,3 +1,5 @@
+*N.B. "(staff)" annotation for a command means it can only be executed by the president or a minister of the given nation.*
+
 ### /nation
 
 * **`/n`**
@@ -42,9 +44,9 @@
     * **`list`** - Gives you the list of all zones in your nation.
     * **`create <name>`** - Create a zone in your nation with the given name defined by the area you've selected with golden axe.
     * **`coowner`**
-        * **`add <player>`** - 
-        * **`remove <player>`** - 
-    * **`setowner <player>`** - 
+        * **`add <player>`** - Make given player coowner of your zone.
+        * **`remove <player>`** - Remove given player from your zone's coowners.
+    * **`setowner <player>`** - Make given player owner of your zone. This means you give your zone to that player and you are not owner or coowner of it anymore.
     * **`delowner`** - 
     * **`sell <amount>`** - 
     * **`buy`** - 
@@ -59,31 +61,31 @@
             * **`build <true|false>`** - Allow/Disallow your coowners to place or break blocks in your zone.
             * **`interact <true|false>`** - Allow/Disallow your coowners to open chests, switch doors, push buttons etc in your zone.
     * **`flag`**
-        * **`pvp <true|false>`** - Enable/Disable pvp in .
-        * **`fire <true|false>`** - Enable/Disable fire spreading in .
-        * **`mobs <true|false>`** - Enable/Disable mob spawning in .
-        * **`explosions <true|false>`** - Enable/Disable exposions in .
+        * **`pvp <true|false>`** - Enable/Disable pvp in your zone.
+        * **`fire <true|false>`** - Enable/Disable fire spreading in your zone.
+        * **`mobs <true|false>`** - Enable/Disable mob spawning in your zone.
+        * **`explosions <true|false>`** - Enable/Disable exposions in your zone.
 
 ### /nationadmin
 
 * **`/na
-    * **`create <name>`** - 
-    * **`delete <nation>`** - 
-    * **`setname <nation> <name>`** - 
-    * **`setpres <nation> <player>`** - 
-    * **`forcejoin <nation> <player>`** - 
-    * **`forceleave <player>`** - 
-    * **`eco <give|take|set> <nation> <amount>
+    * **`create <name>`** - Create an admin nation. See [what admin nations are](https://github.com/Arckenver/Nations/wiki/Admin-Guide#admin-nations) for more details.
+    * **`delete <nation>`** - Force delete of given nation. Its players will be kicked out and it will fall into ruins.
+    * **`setname <nation> <name>`** - Set the given nation's name.
+    * **`setpres <nation> <player>`** - Make given player president of the given nation. Player must be citizen of nation.
+    * **`forcejoin <nation> <player>`** - Force player to join given nation, if not in another nation already.
+    * **`forceleave <player>`** - Kick the given player out of his nation.
+    * **`eco`**
         * **`give <nation> <amount>`** - Give to the given nation's bank the given amount of money
         * **`take <nation> <amount>`** - Take from the given nation's bank the given amount of money
         * **`set <nation> <amount>`** - Set the given nation's money to the given amount
     * **`perm <nation>`**
         * **`outsider`**
-            * **`build <true|false>`** - Allow/Disallow 
-            * **`interact <true|false>`** - Allow/Disallow 
+            * **`build <true|false>`** - Allow/Disallow people who are not in the given nation to place or break blocks in the given nation.
+            * **`interact <true|false>`** - Allow/Disallow people who are not in the given nation to place or break blocks in the given nation.
         * **`citizen`**
-            * **`build <true|false>`** - Allow/Disallow 
-            * **`interact <true|false>`** - Allow/Disallow 
+            * **`build <true|false>`** - Allow/Disallow regular citizens of the given nation to place or break blocks in the given nation.
+            * **`interact <true|false>`** - Allow/Disallow regular citizens of the given nation to place or break blocks in the given nation.
     * **`flag <nation>`**
         * **`pvp <true|false>`** - Enable/Disable pvp in the given nation.
         * **`fire <true|false>`** - Enable/Disable fire spreading in the given nation.
@@ -93,10 +95,10 @@
 ### /nationworld
 
 * **`/nw
-    * **`info [world]`** - 
-    * **`list`** - 
-    * **`enable <world>`** - 
-    * **`disable <world>`** - 
+    * **`info [world]`** - Gives you information about the given world, or the world you're in if none specified.
+    * **`list`** - Gives you a list of all world names.
+    * **`enable <world>`** - Enable Nations in the given world. It will set world's configuration to default configuration.
+    * **`disable <world>`** - Disable Nations in the given world. Player won't be able to create nations or outpost and Nations won't check for perms and flags there.
     * **`perm`**
         * **`build <true|false>`** - Allow/Disallow players place or break blocks in the wilderness.
         * **`interact <true|false>`** - Allow/Disallow players open chests, switch doors, push buttons etc in the wilderness.
