@@ -24,14 +24,14 @@
     * **`minister`**
         * **`add <player>`** - Add given player to nation's ministers. *(president)*
         * **`remove <player>`** - Remove given player from nation's ministers. *(president)*
-    * **`perm`**
+    * **`perm`** *(staff)*
         * **`outsider`**
             * **`build <true|false>`** - Allow/Disallow people who are not in your nation to place or break blocks in your nation.
             * **`interact <true|false>`** - Allow/Disallow people who are not in your nation to open chests, switch doors, push buttons etc in your nation.
         * **`citizen`**
             * **`build <true|false>`** - Allow/Disallow regular citizens of your nation to place or break blocks in your nation.
             * **`interact <true|false>`** - Allow/Disallow regular citizens of your nation to open chests, switch doors, push buttons etc in your nation.
-    * **`flag`**
+    * **`flag`** *(staff)*
         * **`pvp <true|false>`** - Enable/Disable pvp in your nation's region.
         * **`fire <true|false>`** - Enable/Disable fire spreading in your nation's region.
         * **`mobs <true|false>`** - Enable/Disable mob spawning in your nation's region.
