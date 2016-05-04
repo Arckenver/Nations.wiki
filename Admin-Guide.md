@@ -18,7 +18,7 @@ This command enables you to manage nations without being part of its staff. Its 
 * Give, take or set money to/from/of nation bank
 * Delete nation
 
-*See the [full list of commands]() to have a detailed list of `/na` commands*
+*See the [full list of commands](https://github.com/Arckenver/Nations/wiki/Commands) to have a detailed list of `/na` commands*
 
 With this command you can also create admin nations.
 
@@ -28,7 +28,7 @@ Admin nations are nations without president, citizens, money, zones, or claimabl
 
 #### /nationworld
 
-*See the [full list of commands]() to have a detailed list of `/nw` commands*
+*See the [full list of commands](https://github.com/Arckenver/Nations/wiki/Commands) to have a detailed list of `/nw` commands*
 
 ### Configuration
 
