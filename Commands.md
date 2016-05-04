@@ -70,7 +70,7 @@
 
 ### /nationadmin
 
-* **`/na
+* **`/na`**
     * **`create <name>`** - Create an admin nation. See [what admin nations are](https://github.com/Arckenver/Nations/wiki/Admin-Guide#admin-nations) for more details.
     * **`delete <nation>`** - Force delete of given nation. Its players will be kicked out and it will fall into ruins.
     * **`setname <nation> <name>`** - Set the given nation's name.
@@ -96,7 +96,7 @@
 
 ### /nationworld
 
-* **`/nw
+* **`/nw`**
     * **`info [world]`** - Gives you information about the given world, or the world you're in if none specified.
     * **`list`** - Gives you a list of all world names.
     * **`enable <world>`** - Enable Nations in the given world. It will set world's configuration to default configuration.
