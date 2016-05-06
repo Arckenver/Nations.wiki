@@ -14,4 +14,4 @@ Here are the different properties that define a nation.
 * **Money:** The amount of money the nation has.
 * **Upkeeep:** The amount of money the nation has to pay each day not to fall in ruins.
 
-Players can use `/n create <name>` to create a new nation. The territory of the newly created nation will be the block on which the player stands. It costs an amount of money specified in config (default 2500$). The player who creates the nation become its president.
+Players can use `/n create <name>` to create a new nation. The territory of the newly created nation will be the block on which the player stands. It costs an amount of money specified in config *(default 2500$)*. The player who creates the nation become its president.
