@@ -6,7 +6,7 @@ Nations is a pseudo-roleplay protection plugin. It is very similar to ELgarL's [
 
 Here are the different properties that define a nation.
 
-* **Name:** The nation's name that can be changed. It must be alphanumeric. (default between 1 and 16 characters)
+* **Name:** The nation's name that can be changed. It must be alphanumeric. *(default between 1 and 16 characters)*
 * **President:** The unique player that owns the nation.
 * **Ministers:** Players with the same rights as the president. They only can't add/remove other ministers or change the president.
 * **Citizens:** Players that are in the nation. President and ministers are also citizens.
