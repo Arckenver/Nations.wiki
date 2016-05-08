@@ -1,4 +1,4 @@
-
+## Commands
 
 *N.B. "(staff)" annotation for a command means it can only be executed by the president or a minister of the given nation.*
 
