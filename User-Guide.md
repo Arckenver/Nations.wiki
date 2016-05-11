@@ -15,7 +15,8 @@ Here are the different properties that define a nation.
 * **Region:** The nation's territory. It is considered as a horizontal surface that is vertically expanded. It means you can't define a region between layer 20 and 130 for example (you don't have to care about the height of the points you'll select).
 * **Money:** The amount of money the nation has.
 * **Taxes:** The amount of money citizens (except staff members) has to pay to the nation each day. If player can't pay for taxes, he'll be kicked out of the nation automatically.
-* **Upkeep:** The amount of money the nation has to pay each day not to fall in ruins.
+* **Upkeep:** The amount of money the nation has to pay each day not to fall into ruins.
+* **Zones:** The list of all the zones of the nation.
 
 #### Claims and Outposts
 
