@@ -1,6 +1,6 @@
 ### Installation
 
-Grab the [latest release of Nations](https://github.com/Arckenver/Nations/releases) and put the jar file you got in the `mod` folder of your server.
+Grab the [latest release of Nations](https://github.com/Arckenver/Nations/releases) and put the jar file in the `mod` folder of your server.
 
 ### In-game admin commands
 
