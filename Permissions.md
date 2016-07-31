@@ -34,6 +34,7 @@ nations.command.nation.spawn
 nations.command.nation.setspawn
 nations.command.nation.delspawn
 nations.command.nation.buyextra
+nations.command.nation.taxes
 nations.command.nation.minister
 nations.command.nation.perm
 nations.command.nation.flag
