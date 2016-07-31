@@ -12,6 +12,7 @@ Here is the full list of permissions
 ```
 nations.admin.bypass.perm.build
 nations.admin.bypass.perm.interact
+nations.admin.nation.listall
 nations.admin.zone.listall
 nations.command.nation
 nations.command.nation.info
