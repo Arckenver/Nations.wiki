@@ -1,5 +1,3 @@
-# Permissions
-
 Those are the permissions that should be given to standard players
 ```
 nations.command.nation
