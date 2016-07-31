@@ -1,7 +1,15 @@
 # Permissions
 
+Those are the permissions that should be given to standard players
+```
+nations.command.nation
+nations.command.nation.*
+nations.command.zone
+nations.command.zone.*
+```
+
 Here is the full list of permissions
-```plain
+```
 nations.admin.bypass.perm.build
 nations.admin.bypass.perm.interact
 nations.admin.zone.listall
@@ -56,12 +64,4 @@ nations.command.nationworld.enable
 nations.command.nationworld.disable
 nations.command.nationworld.perm
 nations.command.nationworld.flag
-```
-
-Those are the permissions that should be given to standard players
-```plain
-nations.command.nation
-nations.command.nation.*
-nations.command.zone
-nations.command.zone.*
 ```
