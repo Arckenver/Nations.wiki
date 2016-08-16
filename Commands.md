@@ -73,6 +73,7 @@
 * **`/na`**
     * **`create <name>`** - Create an admin nation. See [what admin nations are](https://github.com/Arckenver/Nations/wiki/Admin-Guide#admin-nations) for more details.
     * **`delete <nation>`** - Force delete of given nation. Its players will be kicked out and it will fall into ruins.
+    * **`claim <nation>`** - Make the given nation claim the area you've selected with a golden axe. Area must be adjacent to your nation.
     * **`setname <nation> <name>`** - Set the given nation's name.
     * **`setpres <nation> <player>`** - Make given player president of the given nation. Player must be citizen of nation.
     * **`forcejoin <nation> <player>`** - Force player to join given nation, if not in another nation already.
