@@ -6,6 +6,8 @@ Nations is a pseudo-roleplay protection plugin. It is very similar to ELgarL's [
 
 Players can use `/n create <name>` to create a new nation. The territory of the newly created nation will be the block on which the player stands. It costs an amount of money specified in config *(default 2500$)*. The player who creates the nation become its president.
 
+⚠️ You should instantly put some money into your nation's bank (using `/n deposit <amount>`) so that it isn't removed during the next upkeep collect.
+
 Here are the different properties that define a nation.
 
 * **Name:** The nation's name that can be changed. It must be alphanumeric. *(default between 1 and 16 characters)*
