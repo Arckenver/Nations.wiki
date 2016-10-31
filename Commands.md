@@ -71,6 +71,7 @@
 ### /nationadmin
 
 * **`/na`**
+    * **`reload`** - Reloads the config file.
     * **`create <name>`** - Create an admin nation. See [what admin nations are](https://github.com/Arckenver/Nations/wiki/Admin-Guide#admin-nations) for more details.
     * **`delete <nation>`** - Force delete of given nation. Its players will be kicked out and it will fall into ruins.
     * **`claim <nation>`** - Make the given nation claim the area you've selected with a golden axe. Area must be adjacent to your nation.
