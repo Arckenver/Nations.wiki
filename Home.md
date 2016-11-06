@@ -6,6 +6,7 @@ Here is the official wiki for the Nations plugin. Nations is a Towny-like minecr
 
 * [User Guide](https://github.com/Arckenver/Nations/wiki/User-Guide)
 * [Admin Guide](https://github.com/Arckenver/Nations/wiki/Admin-Guide)
+* [Config Guide](https://github.com/Arckenver/Nations/wiki/Config-Guide)
 * [Commands](https://github.com/Arckenver/Nations/wiki/Commands)
 * [Permissions](https://github.com/Arckenver/Nations/wiki/Permissions)
 
