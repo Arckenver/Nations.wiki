@@ -12,6 +12,7 @@ nations.admin.bypass.perm.build
 nations.admin.bypass.perm.interact
 nations.admin.nation.listall
 nations.admin.zone.listall
+nations.admin.zone.staff
 nations.command.nation
 nations.command.nation.info
 nations.command.nation.here
@@ -43,6 +44,7 @@ nations.command.zone.create
 nations.command.zone.coowner
 nations.command.zone.setowner
 nations.command.zone.delowner
+nations.command.zone.rename
 nations.command.zone.perm
 nations.command.zone.flag
 nations.command.zone.sell
