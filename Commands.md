@@ -50,6 +50,7 @@
         * **`remove <player>`** - Remove given player from your zone's coowners.
     * **`setowner <player>`** - Make given player owner of your zone. This means you give your zone to that player and you are not owner or coowner of it anymore.
     * **`delowner`** - Make the zone owner-free. Also removes the coowners.
+    * **`rename`** - Rename a zone.
     * **`sell <amount>`** - Put the zone up for sale at given price.
     * **`buy`** - Make you buy the zone with your money. You become owner of the zone.
     * **`perm`**
