@@ -24,7 +24,9 @@ With this command you can also create admin nations.
 
 ### Admin nations
 
-Admin nations are nations without president, citizens, money, zones, or claimable block limit. They should be created and managed by admins using the `/na` commands. They can be used to protect special areas like your spawn.
+Admin nations are nations without president, citizens, money or claimable block limit. They should be created and managed by admins using the `/na` commands. They can be used to protect special areas like your spawn.
+Starting on v2.3, you can create zones in admin nations using the same /zone command as you would do with normal nations.
+Zone you put up for sale in admin nation are buyable by everyone.
 
 ### /nationworld
 
