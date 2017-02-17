@@ -36,6 +36,8 @@ nations.command.nation.buyextra
 nations.command.nation.taxes
 nations.command.nation.minister
 nations.command.nation.perm
+nations.command.nation.cost
+nations.command.nation.help
 nations.command.nation.flag
 nations.command.zone
 nations.command.zone.info
