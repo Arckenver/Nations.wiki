@@ -1,12 +1,27 @@
-*N.B. For more information about the commands mentioned here, see [the command reference](https://github.com/Arckenver/Nations/wiki/Commands)*
+# Nations User Guide
 
-Nations is a pseudo-roleplay protection plugin. It is very similar to ELgarL's [Towny](http://palmergames.com/towny). It's also similar to Factions but in a less pvp way.
+This guide is for players using Nations for the first time.
 
-### Nations
+## Creating a Nation
 
-Players can use `/n create <name>` to create a new nation. The territory of the newly created nation will be the block on which the player stands. It costs an amount of money specified in config *(default 2500$)*. The player who creates the nation become its president.
+Once you have found the perfect spot to call home, use `/n create <name>` to create a new nation. This will create your Nation, claim a single block where you are stood and place the default spawn there. It costs an amount of money specified in config (Shown on `/n costs`).
 
-⚠️ You should instantly put some money into your nation's bank (using `/n deposit <amount>`) so that it isn't removed during the next upkeep collect.
+⚠️ You should instantly put some money into your nation's bank (using `/n deposit <amount>`) so that it isn't removed during the next upkeep collect (if it is enabled by default).
+
+You can then claim an area for your Nation using a Golden Axe. Right click to specify one corner, and left click for opposite corner, then use `/n claim` to claim it on behalf of your Nation. Nations do not need to be square or rectangular, you can add on sections of land as you please. You start with a certain amount of blocks by default (Configured by your Admin), after you have used those blocks you will need to buy extra, use `/n buyextra <amount>` to do so, you will only be able to buy a certain amount (Configured by your Admin), and they will cost in game cash (Shown on `/n costs`)
+
+## Inviting players
+
+To invite a player, use `/n invite <player>`, they will then be a citizen of your Nation. Their build/ interaction permissions will be specified on `/n info`, you can then click on the menu to change their permissions. You can promote a player to a Minister to allow them to claim land, invite players, etc. You can add a minister by using `/n minister add <player>`.
+
+## Zones
+
+Zones are basically plots. Use your Golden Axe to mark an area within your Nation, and use `/z create <name>` to create the zone, by default your citizens will have interact but not build access to that zone, you can change the permissions via the clickable menu on `/z info`. You can set an owner or co-owner using `/n setowner <name>`, `/n coowner add <name>`, Owners will have all the permissions you do, but a co-owner's permissions can be set via the clickable menu on `/z info`.
+
+You can also sell zones, for towns, shops, etc. Use `/z sell <price>` to put the zone up for sale for the specified price (don't use the currency symbol), players can then buy the zone using `/z buy`. If you wish to allow players from other Nations to buy zones from your town, enable the Public flag (`/n flag public true`). Currently you must be in a Nation (any Nation) to purchase a zone.
+
+
+## Nation Properties 
 
 Here are the different properties that define a nation.
 
@@ -19,13 +34,3 @@ Here are the different properties that define a nation.
 * **Taxes:** The amount of money citizens (except staff members) has to pay to the nation each day. If player can't pay for taxes, he'll be kicked out of the nation automatically.
 * **Upkeep:** The amount of money the nation has to pay each day not to fall into ruins.
 * **Zones:** The list of all the zones of the nation.
-
-#### Claims and Outposts
-
-Nation staff can claim an area by selecting it with a golden axe and using the `/n claim` command. The selection process is like in WorldEdit : use right/left click to select your first/second point. The selected area must intersect or at least be adjacent to your nation's region.
-
-You can create outposts using the `/n claim outpost` command. You'll claim the block on which you are standing, you'll then be able to claim around that block using golden axe and `/n claim` command. Claiming an outpost is much more costly than a normal claim *(default 1000$)*.
-
-### Zones
-
-Nation staff can create zone inside the nation's region. Select an area with a golden axe and use `/z create <name>`
