@@ -1,9 +1,7 @@
 Those are the permissions that should be given to standard players
 ```
 nations.command.nation
-nations.command.nation.*
 nations.command.zone
-nations.command.zone.*
 ```
 
 Here is the full list of permissions
