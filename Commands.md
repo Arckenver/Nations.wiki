@@ -36,6 +36,8 @@
         * **`fire <true|false>`** - Enable/Disable fire spreading in your nation's region.
         * **`mobs <true|false>`** - Enable/Disable mob spawning in your nation's region.
         * **`explosions <true|false>`** - Enable/Disable exposions in your nation's region.
+        * **`open <true|false>`** - Enable/Disable people being able to join freely your nation.
+        * **`public <true|false>`** - Enable/Disable zone buying for people that are not in your nation.
 
 ### /zone
 
