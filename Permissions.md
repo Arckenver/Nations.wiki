@@ -1,69 +1,10 @@
-Those are the permissions that should be given to standard players
-```
-nations.command.nation
-nations.command.zone
-```
+# Permission to execute commands
 
-Here is the full list of permissions
-```
-nations.admin.bypass.perm.build
-nations.admin.bypass.perm.interact
-nations.admin.nation.listall
-nations.admin.zone.listall
-nations.admin.zone.staff
-nations.command.nation
-nations.command.nation.info
-nations.command.nation.here
-nations.command.nation.list
-nations.command.nation.citizen
-nations.command.nation.create
-nations.command.nation.deposit
-nations.command.nation.withdraw
-nations.command.nation.claim
-nations.command.nation.claim.outpost
-nations.command.nation.unclaim
-nations.command.nation.invite
-nations.command.nation.join
-nations.command.nation.kick
-nations.command.nation.leave
-nations.command.nation.resign
-nations.command.nation.spawn
-nations.command.nation.setspawn
-nations.command.nation.delspawn
-nations.command.nation.buyextra
-nations.command.nation.taxes
-nations.command.nation.minister
-nations.command.nation.perm
-nations.command.nation.cost
-nations.command.nation.help
-nations.command.nation.flag
-nations.command.zone
-nations.command.zone.info
-nations.command.zone.list
-nations.command.zone.create
-nations.command.zone.coowner
-nations.command.zone.setowner
-nations.command.zone.delowner
-nations.command.zone.rename
-nations.command.zone.perm
-nations.command.zone.flag
-nations.command.zone.sell
-nations.command.zone.buy
-nations.command.nationadmin
-nations.command.nationadmin.create
-nations.command.nationadmin.delete
-nations.command.nationadmin.setpres
-nations.command.nationadmin.setname
-nations.command.nationadmin.forcejoin
-nations.command.nationadmin.forceleave
-nations.command.nationadmin.eco
-nations.command.nationadmin.perm
-nations.command.nationadmin.flag
-nations.command.nationworld
-nations.command.nationworld.info
-nations.command.nationworld.list
-nations.command.nationworld.enable
-nations.command.nationworld.disable
-nations.command.nationworld.perm
-nations.command.nationworld.flag
-```
+* `nations.command.nation` to execute all `/nation` commands
+* `nations.command.zone` to execute all `/zone` commands
+* `nations.command.nationadmin` to execute all `/nationadmin` commands
+
+# Permissions to bypass area protection
+
+* `nations.admin.bypass.build` to bypass build protection (breaking and placing blocks)
+* `nations.admin.bypass.interact` to bypass interact protections (opening doors, opening chests etc)
